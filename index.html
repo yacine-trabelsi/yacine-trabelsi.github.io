@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yacine Trabelsi — Systèmes &amp; Réseaux</title>
+<meta name="description" content="Portfolio de Yacine Trabelsi, étudiant en BUT Réseaux et Télécommunications, à la recherche d'une alternance en administration systèmes et réseaux.">
+<style>
+  :root{
+    --bg:#0e1116; --panel:#151a22; --line:#232b36; --text:#e6e9ee; --muted:#9aa4b2;
+    --accent:#3ddc97; --accent2:#5aa9ff;
+    --mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+    --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.6;font-size:17px}
+  a{color:var(--accent2);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:980px;margin:0 auto;padding:0 24px}
+
+  nav{position:sticky;top:0;z-index:10;background:rgba(14,17,22,.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+  nav .logo{font-family:var(--mono);color:var(--accent);font-weight:600}
+  nav ul{list-style:none;display:flex;gap:22px}
+  nav ul a{color:var(--muted);font-size:15px}
+  nav ul a:hover{color:var(--text);text-decoration:none}
+
+  header{padding:110px 0 90px}
+  .prompt{font-family:var(--mono);color:var(--accent);font-size:15px;margin-bottom:18px}
+  .prompt span{color:var(--muted)}
+  h1{font-size:clamp(38px,6vw,62px);line-height:1.08;letter-spacing:-.02em;margin-bottom:18px}
+  h1 em{font-style:normal;color:var(--accent)}
+  .lead{font-size:20px;color:var(--muted);max-width:640px;margin-bottom:34px}
+  .badge{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:14px;
+    border:1px solid var(--line);background:var(--panel);padding:6px 12px;border-radius:999px;margin-bottom:28px}
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(61,220,151,.15)}
+  .btns{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{padding:12px 20px;border-radius:8px;font-weight:600;font-size:15px;border:1px solid var(--line)}
+  .btn.primary{background:var(--accent);color:#0b1410;border-color:var(--accent)}
+  .btn:hover{text-decoration:none;filter:brightness(1.08)}
+  .btn.ghost{color:var(--text)}
+
+  section{padding:80px 0;border-top:1px solid var(--line)}
+  .sec-title{font-family:var(--mono);font-size:14px;color:var(--accent);margin-bottom:8px}
+  h2{font-size:32px;letter-spacing:-.01em;margin-bottom:28px}
+  p + p{margin-top:14px}
+  .muted{color:var(--muted)}
+
+  .grid{display:grid;gap:18px}
+  .g2{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  .g3{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px}
+  .card h3{font-size:18px;margin-bottom:10px}
+  .card .tag{font-family:var(--mono);font-size:12px;color:var(--accent2);text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px;display:block}
+  .card p{color:var(--muted);font-size:15.5px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .chip{font-family:var(--mono);font-size:12.5px;padding:4px 10px;border-radius:6px;background:#1c2330;color:var(--text);border:1px solid var(--line)}
+
+  .skills .card ul{list-style:none;margin-top:6px}
+  .skills .card li{padding:6px 0;border-bottom:1px dashed var(--line);font-size:15.5px;color:var(--muted)}
+  .skills .card li:last-child{border-bottom:none}
+
+  .timeline{border-left:2px solid var(--line);padding-left:26px;display:grid;gap:30px}
+  .tl-item{position:relative}
+  .tl-item::before{content:"";position:absolute;left:-33px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+  .tl-item .when{font-family:var(--mono);font-size:13px;color:var(--accent)}
+  .tl-item h3{font-size:18px;margin:2px 0 6px}
+
+  .contact{text-align:center}
+  .contact .lead{margin:0 auto 30px}
+  .contact .btns{justify-content:center}
+
+  footer{border-top:1px solid var(--line);padding:30px 0;font-size:14px;color:var(--muted);text-align:center;font-family:var(--mono)}
+
+  @media (max-width:640px){
+    nav ul{display:none}
+    header{padding:70px 0 60px}
+    section{padding:60px 0}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#top" class="logo">~/yacine</a>
+    <ul>
+      <li><a href="#apropos">À propos</a></li>
+      <li><a href="#competences">Compétences</a></li>
+      <li><a href="#projets">Projets</a></li>
+      <li><a href="#parcours">Parcours</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header id="top">
+  <div class="wrap">
+    <div class="badge"><span class="dot"></span> Disponible pour une alternance</div>
+    <p class="prompt">yacine@portfolio<span>:~$</span> whoami</p>
+    <h1>Yacine Trabelsi<br><em>Systèmes &amp; Réseaux</em></h1>
+    <p class="lead">Étudiant en BUT Réseaux et Télécommunications, je recherche une alternance en administration systèmes et réseaux en Île-de-France.</p>
+    <div class="btns">
+      <a class="btn primary" href="#contact">Me contacter</a>
+      <a class="btn ghost" href="#projets">Voir mes projets</a>
+    </div>
+  </div>
+</header>
+
+<section id="apropos">
+  <div class="wrap">
+    <p class="sec-title">01 — À propos</p>
+    <h2>Qui je suis</h2>
+    <div class="grid g2">
+      <div>
+        <p>Je suis en BUT Réseaux et Télécommunications (R&amp;T), une formation qui m'apprend à concevoir, déployer et maintenir des infrastructures réseau et des systèmes informatiques.</p>
+        <p>Ce qui me plaît, c'est comprendre comment les choses fonctionnent de bout en bout : du câble au service en ligne. En dehors des cours, je développe aussi mes propres projets web, ce qui me donne une vision complète, de l'infrastructure jusqu'à l'application.</p>
+      </div>
+      <div>
+        <p>Je cherche une <strong>alternance en administration systèmes et réseaux</strong> pour mettre en pratique ce que j'apprends dans un vrai environnement de production.</p>
+        <p>Après mon BUT, je souhaite poursuivre en <strong>école d'ingénieurs</strong>.</p>
+        <p class="muted" style="margin-top:14px">📍 Île-de-France (Mantes-la-Jolie)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="competences" class="skills">
+  <div class="wrap">
+    <p class="sec-title">02 — Compétences</p>
+    <h2>Ce que je sais faire</h2>
+    <div class="grid g3">
+      <div class="card">
+        <span class="tag">Réseaux</span>
+        <h3>Infrastructure réseau</h3>
+        <ul>
+          <li>Modèle OSI, TCP/IP, adressage IPv4/IPv6</li>
+          <li>Commutation, VLAN, routage</li>
+          <li>Configuration d'équipements (Cisco)</li>
+          <li>Services : DHCP, DNS</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="tag">Systèmes</span>
+        <h3>Administration</h3>
+        <ul>
+          <li>Linux (ligne de commande, services)</li>
+          <li>Windows Server</li>
+          <li>Virtualisation</li>
+          <li>Gestion des utilisateurs et des droits</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="tag">Dev &amp; Sécurité</span>
+        <h3>Automatisation &amp; web</h3>
+        <ul>
+          <li>Scripts Bash et Python</li>
+          <li>HTML, CSS, JavaScript</li>
+          <li>Bases de la cybersécurité</li>
+          <li>Git</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projets">
+  <div class="wrap">
+    <p class="sec-title">03 — Projets</p>
+    <h2>Ce que j'ai construit</h2>
+    <div class="grid g2">
+      <div class="card">
+        <span class="tag">Application web</span>
+        <h3>Carnet — suivi des prestations</h3>
+        <p>Application pour une entreprise du BTP (rénovation, plomberie, électricité) : le client suit les prestations réalisées chez lui, et l'entreprise génère des devis et factures en PDF avec numéro client.</p>
+        <div class="chips"><span class="chip">JavaScript</span><span class="chip">Génération PDF</span><span class="chip">UX</span></div>
+      </div>
+      <div class="card">
+        <span class="tag">Projet entrepreneurial</span>
+        <h3>Sites Express</h3>
+        <p>Création de sites vitrines pour les commerces de quartier qui n'ont pas encore de présence en ligne : conception, mise en ligne et suivi au mois.</p>
+        <div class="chips"><span class="chip">HTML/CSS</span><span class="chip">Hébergement</span><span class="chip">Relation client</span></div>
+      </div>
+      <div class="card">
+        <span class="tag">Projet</span>
+        <h3>Ce portfolio</h3>
+        <p>Site statique conçu et mis en ligne par mes soins, sans framework : léger, rapide et lisible sur mobile.</p>
+        <div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">Responsive</span></div>
+      </div>
+      <div class="card">
+        <span class="tag">Formation</span>
+        <h3>Travaux pratiques R&amp;T</h3>
+        <p>Maquettes réseau, configuration de routeurs et commutateurs, mise en place de services réseau et administration de serveurs Linux et Windows en TP.</p>
+        <div class="chips"><span class="chip">Cisco</span><span class="chip">Linux</span><span class="chip">Windows Server</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="parcours">
+  <div class="wrap">
+    <p class="sec-title">04 — Parcours</p>
+    <h2>Formation</h2>
+    <div class="timeline">
+      <div class="tl-item">
+        <span class="when">Après le BUT</span>
+        <h3>Objectif : école d'ingénieurs</h3>
+        <p class="muted">Poursuite d'études visée en réseaux, systèmes ou cybersécurité.</p>
+      </div>
+      <div class="tl-item">
+        <span class="when">En cours</span>
+        <h3>BUT Réseaux et Télécommunications</h3>
+        <p class="muted">Réseaux, systèmes, télécommunications, programmation et cybersécurité.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <p class="sec-title">05 — Contact</p>
+    <h2>Travaillons ensemble</h2>
+    <p class="lead">Vous recrutez un alternant en systèmes et réseaux ? Écrivez-moi, je réponds rapidement.</p>
+    <div class="btns">
+      <a class="btn primary" href="https://github.com/Yacine93100" target="_blank" rel="noopener">Mon GitHub</a>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Yacine Trabelsi — fait main, HTML &amp; CSS</footer>
+
+</body>
+</html>
